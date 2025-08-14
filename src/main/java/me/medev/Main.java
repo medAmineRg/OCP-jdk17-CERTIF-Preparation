@@ -3,6 +3,7 @@ package me.medev;
 import me.medev.primitives.PrimitivesAndWrappers;
 import me.medev.strings.StringManipulation;
 import me.medev.datetime.DateTimeExamples;
+import me.medev.flow.FlowControlExamples;
 
 /**
  * Main class to demonstrate Java SE 17 certification topics
@@ -24,5 +25,9 @@ public class Main {
         // 3. Date-Time API
         System.out.println("\n=== Date-Time API Examples ===");
         DateTimeExamples.demonstrateDateTime();
+
+        // 4. Flow Control
+        System.out.println("\n=== Flow Control Examples ===");
+        FlowControlExamples.demonstrateFlowControl();
     }
 }
