@@ -6,6 +6,7 @@ import me.medev.datetime.DateTimeExamples;
 import me.medev.flow.FlowControlExamples;
 import me.medev.oop.OOPDemo;
 import me.medev.exceptions.ExceptionHandlingDemo;
+import me.medev.collections.CollectionsDemo;
 
 /**
  * Main class to demonstrate Java SE 17 certification topics
@@ -38,6 +39,10 @@ public class Main {
 
         // 6. Exception Handling
         System.out.println("\n=== Exception Handling Examples ===");
-        ExceptionHandlingDemo.demonstrateExceptionHandling();
+        // ExceptionHandlingDemo.demonstrateExceptionHandling();
+
+        // 7. Collections
+        System.out.println("\n=== Collections Examples ===");
+        CollectionsDemo.demonstrateAll();
     }
 }
