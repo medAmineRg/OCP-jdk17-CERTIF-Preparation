@@ -4,6 +4,7 @@ import me.medev.primitives.PrimitivesAndWrappers;
 import me.medev.strings.StringManipulation;
 import me.medev.datetime.DateTimeExamples;
 import me.medev.flow.FlowControlExamples;
+import me.medev.oop.OOPDemo;
 
 /**
  * Main class to demonstrate Java SE 17 certification topics
@@ -29,5 +30,9 @@ public class Main {
         // 4. Flow Control
         System.out.println("\n=== Flow Control Examples ===");
         FlowControlExamples.demonstrateFlowControl();
+
+        // 5. Object-Oriented Programming
+        System.out.println("\n=== OOP Examples ===");
+        OOPDemo.demonstrateOOP();
     }
 }
