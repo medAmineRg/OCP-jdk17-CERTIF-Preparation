@@ -9,6 +9,11 @@ import me.medev.exceptions.ExceptionHandlingDemo;
 import me.medev.collections.CollectionsDemo;
 import me.medev.streams.StreamsDemo;
 import me.medev.concurrent.*;
+import me.medev.io.*;
+
+import java.io.IOException;
+import java.util.logging.LogManager;
+import java.util.logging.Logger;
 
 /**
  * Main class to demonstrate Java SE 17 certification topics
@@ -16,44 +21,60 @@ import me.medev.concurrent.*;
  * @author Mohamed-Amine
  */
 public class Main {
-    public static void main(String[] args) {
-        System.out.println("=== Java SE 17 Certification Practice ===\n");
+    private static final Logger LOGGER = Logger.getLogger(Main.class.getName());
 
-        // 1. Primitives and Wrappers
-        System.out.println("\n=== Primitives and Wrappers Examples ===");
-        PrimitivesAndWrappers.demonstrateTypes();
+    public static void main(String[] args) throws IOException {
+        // Load logging configuration
+        // LogManager.getLogManager().readConfiguration(
+        //         Main.class.getResourceAsStream("/logging.properties"));
 
-        // 2. String Manipulation
-        System.out.println("\n=== String Manipulation Examples ===");
-        StringManipulation.demonstrateStrings();
+        // LOGGER.info("=== Java SE 17 Certification Practice ===");
 
-        // 3. Date-Time API
-        System.out.println("\n=== Date-Time API Examples ===");
-        DateTimeExamples.demonstrateDateTime();
+        // // 1. Primitives and Wrappers
+        // LOGGER.info("\n=== Primitives and Wrappers Examples ===");
+        // PrimitivesAndWrappers.demonstrateTypes();
 
-        // 4. Flow Control
-        System.out.println("\n=== Flow Control Examples ===");
-        FlowControlExamples.demonstrateFlowControl();
+        // // 2. String Manipulation
+        // LOGGER.info("\n=== String Manipulation Examples ===");
+        // StringManipulation.demonstrateStrings();
 
-        // 5. Object-Oriented Programming
-        System.out.println("\n=== OOP Examples ===");
-        OOPDemo.demonstrateOOP();
+        // // 3. Date-Time API
+        // LOGGER.info("\n=== Date-Time API Examples ===");
+        // DateTimeExamples.demonstrateDateTime();
 
-        // 6. Exception Handling
-        System.out.println("\n=== Exception Handling Examples ===");
+        // // 4. Flow Control
+        // LOGGER.info("\n=== Flow Control Examples ===");
+        // FlowControlExamples.demonstrateFlowControl();
+
+        // // 5. Object-Oriented Programming
+        // LOGGER.info("\n=== OOP Examples ===");
+        // OOPDemo.demonstrateOOP();
+
+        // // 6. Exception Handling
+        // LOGGER.info("\n=== Exception Handling Examples ===");
         // ExceptionHandlingDemo.demonstrateExceptionHandling();
 
-        // 7. Collections
-        System.out.println("\n=== Collections Examples ===");
-        CollectionsDemo.demonstrateAll();
+        // // 7. Collections
+        // LOGGER.info("\n=== Collections Examples ===");
+        // CollectionsDemo.demonstrateAll();
 
-        // 8. Streams and Lambda Expressions
-        System.out.println("\n=== Streams and Lambda Examples ===");
-        StreamsDemo.demonstrateAll();
+        // // 8. Streams and Lambda Expressions
+        // LOGGER.info("\n=== Streams and Lambda Examples ===");
+        // StreamsDemo.demonstrateAll();
 
-        // 9. Concurrent Programming
-        System.out.println("\n=== Concurrent Programming Examples ===");
-        ThreadDemo.demonstrateThreads();
-        ConcurrentCollectionsDemo.demonstrateAll();
+        // // 9. Concurrent Programming
+        // LOGGER.info("\n=== Concurrent Programming Examples ===");
+        // try {
+        //     ThreadDemo.demonstrateThreads();
+        // } catch (Exception e) {
+        //     // TODO Auto-generated catch block
+        //     e.printStackTrace();
+        // }
+        // ConcurrentCollectionsDemo.demonstrateAll();
+
+        // 10. I/O Operations
+        LOGGER.info("\n=== I/O Examples ===");
+        SerializationDemo.demonstrateAll();
+        PathApiDemo.demonstratePathOperations();
     }
 }
