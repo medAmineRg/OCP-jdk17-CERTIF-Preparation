@@ -8,6 +8,7 @@ import me.medev.oop.OOPDemo;
 import me.medev.exceptions.ExceptionHandlingDemo;
 import me.medev.collections.CollectionsDemo;
 import me.medev.streams.StreamsDemo;
+import me.medev.concurrent.*;
 
 /**
  * Main class to demonstrate Java SE 17 certification topics
@@ -49,5 +50,10 @@ public class Main {
         // 8. Streams and Lambda Expressions
         System.out.println("\n=== Streams and Lambda Examples ===");
         StreamsDemo.demonstrateAll();
+
+        // 9. Concurrent Programming
+        System.out.println("\n=== Concurrent Programming Examples ===");
+        ThreadDemo.demonstrateThreads();
+        ConcurrentCollectionsDemo.demonstrateAll();
     }
 }
