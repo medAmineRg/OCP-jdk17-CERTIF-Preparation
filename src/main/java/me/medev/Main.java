@@ -28,7 +28,7 @@ public class Main {
     public static void main(String[] args) throws IOException {
         // Load logging configuration
         // LogManager.getLogManager().readConfiguration(
-        //         Main.class.getResourceAsStream("/logging.properties"));
+        // Main.class.getResourceAsStream("/logging.properties"));
 
         // LOGGER.info("=== Java SE 17 Certification Practice ===");
 
@@ -67,10 +67,10 @@ public class Main {
         // // 9. Concurrent Programming
         // LOGGER.info("\n=== Concurrent Programming Examples ===");
         // try {
-        //     ThreadDemo.demonstrateThreads();
+        // ThreadDemo.demonstrateThreads();
         // } catch (Exception e) {
-        //     // TODO Auto-generated catch block
-        //     e.printStackTrace();
+        // // TODO Auto-generated catch block
+        // e.printStackTrace();
         // }
         // ConcurrentCollectionsDemo.demonstrateAll();
 
