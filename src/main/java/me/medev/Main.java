@@ -10,6 +10,8 @@ import me.medev.collections.CollectionsDemo;
 import me.medev.streams.StreamsDemo;
 import me.medev.concurrent.*;
 import me.medev.io.*;
+import me.medev.i18n.LocalizationDemo;
+import me.medev.jdbc.JDBCDemo;
 
 import java.io.IOException;
 import java.util.logging.LogManager;
@@ -80,5 +82,9 @@ public class Main {
         // 11. JDBC
         LOGGER.info("\n=== JDBC Examples ===");
         JDBCDemo.demonstrateAll();
+
+        // 12. Localization
+        LOGGER.info("\n=== Localization Examples ===");
+        LocalizationDemo.demonstrateAll();
     }
 }
