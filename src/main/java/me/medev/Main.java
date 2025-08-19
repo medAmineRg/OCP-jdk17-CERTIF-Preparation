@@ -76,5 +76,9 @@ public class Main {
         LOGGER.info("\n=== I/O Examples ===");
         SerializationDemo.demonstrateAll();
         PathApiDemo.demonstratePathOperations();
+
+        // 11. JDBC
+        LOGGER.info("\n=== JDBC Examples ===");
+        JDBCDemo.demonstrateAll();
     }
 }
