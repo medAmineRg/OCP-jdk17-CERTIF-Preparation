@@ -518,6 +518,7 @@ B) 10
 C) 16
 D) Implementation dependent
 ANSWER: c
+
 ---
 
 ### Question 33
@@ -528,6 +529,7 @@ B) `Files.exists(path)`
 C) `Files.checkExists(path)`
 D) `path.exists()`
 ANSWER: a
+
 ---
 
 ### Question 34
@@ -546,6 +548,7 @@ B) DEFAULT
 C) Empty string
 D) Exception is thrown
 ANSWER: b
+
 ---
 
 ### Question 35
@@ -556,6 +559,7 @@ B) next()
 C) forward()
 D) advance()
 ANSWER: b
+
 ---
 
 ### Question 36
@@ -575,6 +579,7 @@ B) Deadlock prevention
 C) Race condition
 D) Thread interruption
 ANSWER: a
+
 ---
 
 ### Question 37
@@ -585,6 +590,7 @@ B) LinkedHashSet
 C) TreeSet
 D) EnumSet
 ANSWER: c
+
 ---
 
 ### Question 38
@@ -603,6 +609,7 @@ B) [A, B, X]
 C) [X, A, C]
 D) [A, X, B, C]
 ANSWER: a
+
 ---
 
 ### Question 39
@@ -613,6 +620,7 @@ B) It uses {0}, {1} as placeholders
 C) It's thread-safe
 D) It only works with String arguments
 ANSWER: b
+
 ---
 
 ### Question 40
@@ -636,6 +644,7 @@ B) InterruptedException is thrown and caught
 C) Thread continues sleeping
 D) Compilation error
 ANSWER: b
+
 ---
 
 ### Question 41
@@ -646,6 +655,7 @@ B) reduce()
 C) flatMap()
 D) collect()
 ANSWER: d
+
 ---
 
 ### Question 42
@@ -656,6 +666,7 @@ B) Fail-fast works with concurrent modifications, fail-safe doesn't
 C) No difference
 D) Fail-safe is faster
 ANSWER: a
+
 ---
 
 ### Question 43
@@ -666,6 +677,7 @@ B) `record Person(String name) extends Object { }`
 C) `record Person(var name) { }`
 D) `record Person(String name) implements Serializable { }`
 ANSWER: a
+
 ---
 
 ### Question 44
@@ -686,6 +698,7 @@ B) 3
 C) 4
 D) Compilation error
 ANSWER: d
+
 ---
 
 ### Question 45
@@ -696,6 +709,7 @@ B) submit()
 C) invoke()
 D) schedule()
 ANSWER: b
+
 ---
 
 ### Question 46
@@ -706,6 +720,7 @@ B) Throws an exception
 C) Skips the operation
 D) Depends on options provided
 ANSWER: d
+
 ---
 
 ### Question 47
@@ -716,6 +731,7 @@ B) @NonNull
 C) @NotNull
 D) None of the above
 ANSWER: c
+
 ---
 
 ### Question 48
@@ -732,7 +748,8 @@ A) 18
 B) 19
 C) 20
 D) 21
-ANSWER:  b
+ANSWER: b
+
 ---
 
 ### Question 49
@@ -743,6 +760,7 @@ B) They can use -> arrows
 C) They return a value
 D) All of the above
 ANSWER:d
+
 ---
 
 ### Question 50
@@ -753,6 +771,7 @@ B) `class MyException extends RuntimeException { }`
 C) `class MyException extends Throwable { }`
 D) All of the above are valid
 ANSWER: b
+
 ---
 
 ## Answer Key
